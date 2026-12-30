@@ -76,6 +76,10 @@
       "linkedin": "LinkedIn",
       "experience": "See experience",
       "cv": "Download CV"
+    },
+    "badge": {
+      "label": "{name}'s badge. Press to turn it over, or drag it.",
+      "hint": "Drag · Press to flip"
     }
   },
   "about": {

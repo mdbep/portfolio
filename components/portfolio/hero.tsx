@@ -59,7 +59,7 @@ function Hero() {
   return (
     <section
       id="top"
-      className="relative mx-auto grid max-w-6xl gap-10 px-4 pt-12 pb-20 sm:px-8 sm:pt-16 sm:pb-24 lg:grid-cols-[1.4fr_1fr] lg:gap-16"
+      className="relative z-20 mx-auto grid max-w-6xl gap-10 px-4 pt-12 pb-20 sm:px-8 sm:pt-16 sm:pb-24 lg:grid-cols-[1.4fr_1fr] lg:gap-16"
     >
       <div className="flex flex-col gap-8">
         <div className="flex items-center gap-3 font-mono text-[11px] tracking-widest text-muted-foreground uppercase">
@@ -190,7 +190,7 @@ function Hero() {
         transition={{ duration: 0.6, ease, delay: reduce ? 0 : 0.25 }}
         className="flex flex-col gap-5"
       >
-        <HeroBadge role={t("role")} meta={profile.location} />
+        <HeroBadge />
       </motion.aside>
     </section>
   )

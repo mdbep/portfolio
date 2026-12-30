@@ -76,6 +76,10 @@
       "linkedin": "LinkedIn",
       "experience": "Ver experiencia",
       "cv": "Descargar CV"
+    },
+    "badge": {
+      "label": "Acreditación de {name}. Pulsa para darle la vuelta o arrástrala.",
+      "hint": "Arrastra · Pulsa para girar"
     }
   },
   "about": {

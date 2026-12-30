@@ -28,7 +28,7 @@ export default async function Page({
   setRequestLocale(locale)
 
   return (
-    <div className="relative isolate min-h-svh bg-background text-foreground">
+    <div className="relative isolate min-h-svh overflow-x-clip bg-background text-foreground">
       <Background />
       <div className="relative z-10">
         <ConsoleSignature />
