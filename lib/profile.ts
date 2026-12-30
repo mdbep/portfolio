@@ -118,7 +118,7 @@ export const profile: Profile = {
   skills: [
     {
       id: "languages",
-      items: ["TypeScript", "JavaScript", "Python", "SQL"],
+      items: ["TypeScript", "JavaScript", "Python", "Swift", "SQL"],
     },
     {
       id: "frontend",
