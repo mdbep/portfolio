@@ -204,6 +204,28 @@
       "npm": "npm package"
     },
     "entries": {
+      "octo": {
+        "name": "Octo",
+        "role": "Personal project",
+        "summary": "Native activity monitor for the macOS menu bar. An octopus drawn with Metal gives one arm to each reading: CPU, GPU, memory, temperature, power, network, disk and battery. Written in Swift with no external dependencies, and open source (MIT).",
+        "highlights": [
+          "Octopus animated by a Metal compute shader: the suckers show the level of each reading and the skin changes color with heat.",
+          "Temperatures, fans, frequencies and power read from AppleSMC and IOReport in read-only mode, with no administrator password.",
+          "Attributes usage to the app responsible for it, including processes that start and exit between two readings.",
+          "Uses 0.2 to 0.3% of one core with only the menu bar showing, measured on an M5 Max with its own benchmark mode."
+        ]
+      },
+      "lince": {
+        "name": "Lince",
+        "role": "Personal project",
+        "summary": "Native screenshot and screen recording app for macOS. Captures an area, a window or the full screen, records to MP4 or GIF, and leaves the result in a floating thumbnail to copy, drag or edit. Swift and AppKit with no external dependencies, open source (MIT), and no accounts, cloud or telemetry.",
+        "highlights": [
+          "Capture built on ScreenCaptureKit, with a pixel-level magnifier and a selection that snaps to window edges.",
+          "Custom GIF encoder that stores only what changes in each frame; recordings can switch between MP4 and GIF afterwards.",
+          "Editor with annotations, pixelation and gradient backdrops that take their colors from the capture itself.",
+          "Offline OCR with Vision, a command palette and configurable global shortcuts."
+        ]
+      },
       "super-scheduler": {
         "name": "SuperScheduler",
         "role": "Personal project",

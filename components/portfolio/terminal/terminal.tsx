@@ -12,7 +12,7 @@ import { Button } from "@/components/ui/button"
 import { usePathname, useRouter } from "@/i18n/navigation"
 import { resolveLocale } from "@/i18n/routing"
 import { parseString, parseStringArray } from "@/lib/i18n-values"
-import { profile, profileTimeZone } from "@/lib/profile"
+import { profile, profileTimeZone, projectHref } from "@/lib/profile"
 import {
   completions,
   execute,
@@ -104,7 +104,7 @@ function Terminal() {
         id: p.id,
         name: tProjects(`${p.id}.name`),
         summary: tProjects(`${p.id}.summary`),
-        url: p.url,
+        url: projectHref(p),
       })),
       experience: profile.experience.map((e) => {
         const end =

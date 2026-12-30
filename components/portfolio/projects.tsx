@@ -9,7 +9,7 @@ import { ArrowUpRight01Icon } from "@hugeicons/core-free-icons"
 import { ProjectDialog } from "@/components/portfolio/project-dialog"
 import { SectionHeading } from "@/components/portfolio/section-heading"
 import { Badge } from "@/components/ui/badge"
-import { profile } from "@/lib/profile"
+import { profile, projectHref } from "@/lib/profile"
 import type { ProjectEntry } from "@/types/profile"
 
 const ease = [0.16, 1, 0.3, 1] as const
@@ -44,7 +44,8 @@ function Projects() {
         {entries.map((entry, index) => {
           const name = tEntries(`${entry.id}.name`)
           const summary = tEntries(`${entry.id}.summary`)
-          const host = entry.url ? hostFromUrl(entry.url) : null
+          const href = projectHref(entry)
+          const host = href ? hostFromUrl(href) : null
 
           return (
             <motion.li
@@ -75,9 +76,9 @@ function Projects() {
                   <h3 className="font-heading text-base font-medium tracking-tight text-foreground sm:text-lg">
                     {name}
                   </h3>
-                  {entry.url && host ? (
+                  {href && host ? (
                     <a
-                      href={entry.url}
+                      href={href}
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={(event) => event.stopPropagation()}

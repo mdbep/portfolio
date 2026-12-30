@@ -19,6 +19,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog"
 import { parseStringArray } from "@/lib/i18n-values"
+import { projectHref } from "@/lib/profile"
 import type { ProjectEntry } from "@/types/profile"
 
 function hostFromUrl(url: string): string {
@@ -45,7 +46,8 @@ function ProjectDialog({ project, open, onOpenChange }: ProjectDialogProps) {
   const summary = tEntries(`${project.id}.summary`)
   const role = tEntries(`${project.id}.role`)
   const highlights = parseStringArray(tEntries.raw(`${project.id}.highlights`))
-  const host = project.url ? hostFromUrl(project.url) : null
+  const href = projectHref(project)
+  const host = href ? hostFromUrl(href) : null
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>

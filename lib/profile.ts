@@ -1,8 +1,13 @@
-import type { Profile } from "@/types/profile"
+import type { Profile, ProjectEntry } from "@/types/profile"
 
-export const portfolioUpdatedAt = "2026-05-20"
+export const portfolioUpdatedAt = "2026-12-30"
 
 export const profileTimeZone = "Europe/Andorra"
+
+/** Public link for a project: its site, or its repository when it has none. */
+export function projectHref(project: ProjectEntry): string | undefined {
+  return project.url ?? project.repo
+}
 
 export const profile: Profile = {
   name: "Luis Enrique Pina Herce",
@@ -150,6 +155,24 @@ export const profile: Profile = {
     },
   ],
   projects: [
+    {
+      id: "octo",
+      repo: "https://github.com/mdbep/octo",
+      stack: ["Swift", "AppKit", "SwiftUI", "Metal", "IOKit", "XCTest"],
+    },
+    {
+      id: "lince",
+      repo: "https://github.com/mdbep/lince",
+      stack: [
+        "Swift",
+        "AppKit",
+        "ScreenCaptureKit",
+        "AVFoundation",
+        "Vision",
+        "Core Image",
+        "Accelerate",
+      ],
+    },
     {
       id: "super-scheduler",
       url: "https://superscheduler.org",

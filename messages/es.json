@@ -204,6 +204,28 @@
       "npm": "Paquete npm"
     },
     "entries": {
+      "octo": {
+        "name": "Octo",
+        "role": "Proyecto personal",
+        "summary": "Monitor de actividad nativo para la barra de menús de macOS. Un pulpo dibujado con Metal dedica un brazo a cada medida: CPU, GPU, memoria, temperatura, energía, red, disco y batería. Escrito en Swift sin dependencias externas y de código abierto (MIT).",
+        "highlights": [
+          "Pulpo animado con un sombreador de cómputo en Metal: las ventosas marcan el nivel de cada medida y la piel cambia de color con el calor.",
+          "Temperaturas, ventiladores, frecuencias y consumo leídos de AppleSMC e IOReport en modo lectura, sin contraseña de administrador.",
+          "Atribuye el consumo a la app responsable, incluidos los procesos que nacen y mueren entre dos lecturas.",
+          "Con solo la barra de menús gasta entre el 0,2 y el 0,3 % de un núcleo, medido en un M5 Max con su propio modo de benchmark."
+        ]
+      },
+      "lince": {
+        "name": "Lince",
+        "role": "Proyecto personal",
+        "summary": "App nativa de capturas y grabación de pantalla para macOS. Captura un área, una ventana o la pantalla completa, graba en MP4 o GIF y deja el resultado en una miniatura flotante para copiarlo, arrastrarlo o editarlo. Swift y AppKit sin dependencias externas, de código abierto (MIT) y sin cuentas, nube ni telemetría.",
+        "highlights": [
+          "Captura con ScreenCaptureKit, lupa para afinar al píxel y selección que se pega a los bordes de las ventanas.",
+          "Codificador de GIF propio que solo guarda lo que cambia en cada fotograma; permite cambiar entre MP4 y GIF después de grabar.",
+          "Editor con anotaciones, pixelado y fondos degradados con colores sacados de la propia captura.",
+          "OCR sin conexión con Vision, paleta de comandos y atajos globales configurables."
+        ]
+      },
       "super-scheduler": {
         "name": "SuperScheduler",
         "role": "Proyecto personal",

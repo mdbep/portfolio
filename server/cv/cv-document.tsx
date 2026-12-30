@@ -10,7 +10,7 @@ import {
   View,
 } from "@react-pdf/renderer"
 
-import { profile } from "@/lib/profile"
+import { profile, projectHref } from "@/lib/profile"
 
 const FONT_DIR = path.join(process.cwd(), "public/fonts/cv")
 
@@ -628,6 +628,7 @@ function CvDocument({ labels }: CvDocumentProps) {
           <SectionTitle index="04" title={labels.sections.projects} />
           {profile.projects.map((entry, idx) => {
             const data = labels.projectEntry(entry.id)
+            const href = projectHref(entry)
             const isLast = idx === profile.projects.length - 1
             return (
               <View
@@ -641,9 +642,9 @@ function CvDocument({ labels }: CvDocumentProps) {
               >
                 <View style={styles.projectHeader}>
                   <Text style={styles.projectName}>{data.name}</Text>
-                  {entry.url ? (
-                    <Link src={entry.url} style={styles.projectUrl}>
-                      {entry.url.replace(/^https?:\/\/(www\.)?/, "")}
+                  {href ? (
+                    <Link src={href} style={styles.projectUrl}>
+                      {href.replace(/^https?:\/\/(www\.)?/, "")}
                     </Link>
                   ) : null}
                 </View>
